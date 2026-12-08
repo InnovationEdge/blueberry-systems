@@ -8,6 +8,11 @@ import type { getT } from '../i18n';
  * down to its case study in Portfolio.
  */
 export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; onOpenProject?: (i: number) => void }) {
+  // The copy says "{n} sectors"; the count comes from the data so adding a
+  // project cannot leave the heading a number behind, as "Six" once was.
+  const count = String(INDUSTRIES.length);
+  // Sectors without a translation yet (Travel, Energy, Lifestyle) fall back
+  // to the English name below rather than to a machine translation.
   const labels: Record<string, string> = {
     Social: t.indSocial,
     'Legal Tech': t.indLegal,
@@ -24,13 +29,13 @@ export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; o
             <div>
               <SectionEyebrow num="00" label={t.industriesEyebrow} />
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight max-w-xl text-zinc-700 dark:text-zinc-300">
-                {t.industriesTitle1}{' '}
+                {t.industriesTitle1.replace('{n}', count)}{' '}
                 <span className="text-black dark:text-white">{t.industriesTitleAccent}</span>{' '}
                 {t.industriesTitle2}
               </h2>
             </div>
             <p className="text-xs text-zinc-600 dark:text-zinc-400 font-mono uppercase tracking-[0.22em] max-w-xs md:text-right">
-              {t.industriesNote}
+              {t.industriesNote.replace('{n}', count)}
             </p>
           </div>
         </Reveal>
@@ -39,10 +44,17 @@ export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; o
             child is the Reveal wrapper, and the anchor inside it was sizing to
             its own content. Tiles in one row measured 103 and 87 whenever a
             codename wrapped to two lines ("Georgian Insurance" does so in every
-            language), so the row did not line up along the bottom. */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+            language), so the row did not line up along the bottom.
+            Nine tiles: a 3 by 3 block, one row only once a tile can be as
+            wide as the 131px the six-column row used to give it (2xl). On a
+            phone the ninth tile spans both columns instead of sitting alone. */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 2xl:grid-cols-9 gap-3">
           {INDUSTRIES.map((s, i) => (
-            <Reveal key={s.name} delay={i * 0.05} className="h-full">
+            <Reveal
+              key={s.name}
+              delay={i * 0.05}
+              className={i === INDUSTRIES.length - 1 && i % 2 === 0 ? 'h-full col-span-2 sm:col-span-1' : 'h-full'}
+            >
               <a
                 href="#portfolio"
                 onClick={(e) => {

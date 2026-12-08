@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, X } from 'lucide-react';
 import { MagneticButton } from './primitives';
 import { PORTFOLIO } from '../data';
+import { projectCopy } from '../lib/projectCopy';
 import { useFocusTrap } from '../hooks';
 import type { getT } from '../i18n';
 
@@ -75,9 +76,11 @@ export function ProjectModal({
       {index !== null &&
         (() => {
           const p = PORTFOLIO[index];
-          const localizedCategory = [t.proj1Category, t.proj2Category, t.proj3Category, t.proj4Category, t.proj5Category, t.proj6Category][index] ?? p.category;
-          const localizedChallenge = [t.proj1Challenge, t.proj2Challenge, t.proj3Challenge, t.proj4Challenge, t.proj5Challenge, t.proj6Challenge][index] ?? p.challenge;
-          const localizedSolution = [t.proj1Solution, t.proj2Solution, t.proj3Solution, t.proj4Solution, t.proj5Solution, t.proj6Solution][index] ?? p.solution;
+          const {
+            category: localizedCategory,
+            challenge: localizedChallenge,
+            solution: localizedSolution,
+          } = projectCopy(t, p);
           return (
             <>
               <motion.div

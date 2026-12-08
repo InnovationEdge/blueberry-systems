@@ -164,13 +164,19 @@ interface T {
   fromPrice3: string; timeline3: string;
   // Portfolio subtitle
   portfolioSubtitle: string;
-  // Portfolio cards (visible in grid)
-  proj1Category: string; proj1Desc: string; proj1Challenge: string; proj1Solution: string;
-  proj2Category: string; proj2Desc: string; proj2Challenge: string; proj2Solution: string;
-  proj3Category: string; proj3Desc: string; proj3Challenge: string; proj3Solution: string;
-  proj4Category: string; proj4Desc: string; proj4Challenge: string; proj4Solution: string;
-  proj5Category: string; proj5Desc: string; proj5Challenge: string; proj5Solution: string;
-  proj6Category: string; proj6Desc: string; proj6Challenge: string; proj6Solution: string;
+  // Portfolio card translations. Optional: the English text lives once, in
+  // PORTFOLIO (src/data.ts), and a project's copySlot picks its proj<n> set
+  // here. English keeps none of these, so the two can no longer drift apart;
+  // a locale without a slot's keys falls back to the English card. Delete a
+  // key when its English source changes: a stale translation goes on making
+  // the claim the English card has dropped (2026-12-08 kept only the
+  // categories and the two descriptions whose English was unchanged).
+  proj1Category?: string; proj1Desc?: string; proj1Challenge?: string; proj1Solution?: string;
+  proj2Category?: string; proj2Desc?: string; proj2Challenge?: string; proj2Solution?: string;
+  proj3Category?: string; proj3Desc?: string; proj3Challenge?: string; proj3Solution?: string;
+  proj4Category?: string; proj4Desc?: string; proj4Challenge?: string; proj4Solution?: string;
+  proj5Category?: string; proj5Desc?: string; proj5Challenge?: string; proj5Solution?: string;
+  proj6Category?: string; proj6Desc?: string; proj6Challenge?: string; proj6Solution?: string;
   // Testimonials
   test1Quote: string; test1Role: string;
   test2Quote: string; test2Role: string;

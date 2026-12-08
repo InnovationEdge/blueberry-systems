@@ -18,8 +18,8 @@ type Props = Pick<Project, 'shot' | 'shotKind' | 'shotAlt' | 'hero'>;
 
 /**
  * The product's own mark, floated over the gradient at the top-left.
- * Backdrop blur plus a hairline border so it holds up on any of the six
- * hero gradients without needing a per-project treatment.
+ * Backdrop blur plus a hairline border so it holds up on any of the hero
+ * gradients without needing a per-project treatment.
  *
  * Lives outside WorkShot so it sits over the abstract fallback mockup too:
  * a project can have a logo without having a usable screenshot yet.

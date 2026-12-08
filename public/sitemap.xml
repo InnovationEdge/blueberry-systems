@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/0.9">
   <url>
     <loc>https://blueberrysystems.codes/</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/"/>
@@ -23,7 +23,7 @@
     <image:image>
       <image:loc>https://blueberrysystems.codes/work/vybe.png</image:loc>
       <image:title>Vybe, short-form video app built by Blueberry Systems</image:title>
-      <image:caption>The Vybe For You feed on iPhone, with the live tab, engagement rail and bottom navigation.</image:caption>
+      <image:caption>The Vybe For You feed, with the LIVE tab, engagement rail and bottom navigation.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://blueberrysystems.codes/work/knowhow.png</image:loc>
@@ -36,14 +36,29 @@
       <image:caption>The Georgian Insurance quote form, with departure and return dates and traveller count.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://blueberrysystems.codes/work/eurosimo.png</image:loc>
+      <image:title>Eurosimo, travel eSIM store built by Blueberry Systems</image:title>
+      <image:caption>A Eurosimo eSIM on iPhone for a Türkiye plan, showing data left, days left, plan details and an Add data button.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueberrysystems.codes/work/apd.png</image:loc>
+      <image:title>APD Systems, corporate website and CMS built by Blueberry Systems</image:title>
+      <image:caption>The APD Systems home page in English, with the services menu, language switcher and hero.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://blueberrysystems.codes/work/skyinink.png</image:loc>
+      <image:title>Sky in Ink, on-device astrology app built by Blueberry Systems</image:title>
+      <image:caption>The Sky in Ink birth chart screen: a chart wheel with planets, house numbers and aspect lines, and a Sun, Moon and Rising summary.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://blueberrysystems.codes/work/reach.png</image:loc>
-      <image:title>Reach, multi-channel campaign platform built by Blueberry Systems</image:title>
-      <image:caption>The Reach landing page: SMS, WhatsApp and Viber campaigns with Meta, Google and TikTok ad accounts in one place.</image:caption>
+      <image:title>Reach, messaging and ad reporting platform built by Blueberry Systems</image:title>
+      <image:caption>The Reach console in its public demo workspace with sample data: message delivery, sends by channel, failure reasons and prepaid credit.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://blueberrysystems.codes/work/direct.png</image:loc>
-      <image:title>Direct, end-to-end encrypted messenger built by Blueberry Systems</image:title>
-      <image:caption>The Direct chat list on mobile, with pinned conversations, unread badges and a status ring.</image:caption>
+      <image:title>Direct, mobile messenger built by Blueberry Systems</image:title>
+      <image:caption>The Direct chat list on mobile, with a pinned conversation, unread badges and a status ring.</image:caption>
     </image:image>
   </url>
 

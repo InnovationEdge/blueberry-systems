@@ -4,6 +4,7 @@ import { BorderBeam } from './ui/border-beam';
 import { useHoverCapable } from '../hooks';
 import { WorkShot, LogoTile } from './WorkShot';
 import { PORTFOLIO } from '../data';
+import { projectCopy } from '../lib/projectCopy';
 import type { getT } from '../i18n';
 
 /* ─── Abstract product mockup (CSS-only, no images) ─── */
@@ -89,7 +90,7 @@ export function Portfolio({ t, onOpen }: { t: ReturnType<typeof getT>; onOpen: (
                 {t.portfolioTitle}
               </h2>
               <p className="text-zinc-600 dark:text-zinc-400 mt-4 max-w-md text-base">
-                {t.portfolioSubtitle}
+                {t.portfolioSubtitle.replace('{n}', String(PORTFOLIO.length))}
               </p>
             </div>
             <a
@@ -104,8 +105,7 @@ export function Portfolio({ t, onOpen }: { t: ReturnType<typeof getT>; onOpen: (
         {/* Equal grid (no featured pedestal) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {PORTFOLIO.map((p, idx) => {
-            const localizedCategory = [t.proj1Category, t.proj2Category, t.proj3Category, t.proj4Category, t.proj5Category, t.proj6Category][idx] ?? p.category;
-            const localizedDesc = [t.proj1Desc, t.proj2Desc, t.proj3Desc, t.proj4Desc, t.proj5Desc, t.proj6Desc][idx] ?? p.desc;
+            const { category: localizedCategory, desc: localizedDesc } = projectCopy(t, p);
             return (
               <Reveal key={p.title} delay={idx * 0.05}>
                 <button
