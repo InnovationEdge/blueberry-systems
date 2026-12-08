@@ -21,7 +21,7 @@ const ORIGIN = 'https://blueberrysystems.codes';
 const TITLE_MAX = 60;
 const DESC_MAX = 160;
 /** Bump alongside the ?v= in index.html so a stale page cannot pass. */
-const FAVICON_VERSION = 6;
+const FAVICON_VERSION = 7;
 
 const problems = [];
 const fail = (file, msg) => problems.push(`${file}: ${msg}`);
