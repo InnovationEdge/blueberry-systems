@@ -1,6 +1,6 @@
 # Blueberry Systems · robots.txt
 # https://blueberrysystems.codes
-# Last updated: 2026-05-27
+# Last updated: 2026-12-08
 
 # Major search engines — explicit allow (helps with priority)
 User-agent: Googlebot
@@ -21,7 +21,9 @@ Allow: /
 Allow: /.well-known/security.txt
 Disallow: /api/
 
-# Block aggressive AI scrapers (keep search engines fully allowed)
+# Block AI TRAINING crawlers. Answer-engine crawlers that cite their
+# sources (PerplexityBot, OAI-SearchBot, ChatGPT-User) are deliberately
+# left allowed: being cited in AI answers is search visibility.
 User-agent: GPTBot
 Disallow: /
 
@@ -35,9 +37,6 @@ User-agent: anthropic-ai
 Disallow: /
 
 User-agent: Google-Extended
-Disallow: /
-
-User-agent: PerplexityBot
 Disallow: /
 
 User-agent: Bytespider

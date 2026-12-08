@@ -161,11 +161,15 @@ console.log('\n== document');
   ok('has a skip-to-content link', doc.skipLink);
   ok('html lang is set', !!doc.lang, doc.lang);
 
-  const ring = await page.evaluate(() => {
+  const ring = await page.evaluate(async () => {
     const results = [];
     const els = [...document.querySelectorAll('a,button')].filter((e) => e.getBoundingClientRect().width > 0).slice(0, 6);
     for (const e of els) {
       e.focus();
+      // Links carrying transition-all animate the outline in from 0px; reading
+      // it the instant focus lands measured the first frame of that transition
+      // and reported 4 of 6 rings missing when every one settles at 2px.
+      await Promise.all(e.getAnimations().map((x) => x.finished.catch(() => {})));
       const cs = getComputedStyle(e);
       const has = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || cs.boxShadow !== 'none';
       results.push({ label: (e.getAttribute('aria-label') || e.textContent || '').trim().slice(0, 18), has });

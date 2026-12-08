@@ -180,6 +180,24 @@ for (const p of pages) {
   }
 }
 
+// 13. Every sitemap entry must be a page a crawler can index. Six entries were
+//     #fragments (/#pricing, /#faq...), which every search engine strips, so
+//     the sitemap listed the home page seven times. Each <loc> must also map
+//     to a page the build actually emitted.
+{
+  const sm = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
+  const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  if (locs.length < 10) fail('sitemap.xml', `only ${locs.length} <loc> entries; did a generator stop matching?`);
+  for (const u of locs) {
+    if (u.includes('#')) fail('sitemap.xml', `fragment URL ${u}`);
+    else if (!u.startsWith(`${ORIGIN}/`)) fail('sitemap.xml', `off-origin URL ${u}`);
+    else {
+      const rel = u.slice(ORIGIN.length + 1).replace(/(^|\/)$/, '$1index.html');
+      if (!existsSync(join(DIST, rel))) fail('sitemap.xml', `${u} has no built page`);
+    }
+  }
+}
+
 /**
  * vercel.json decides what every URL on the site resolves to, and it is not
  * part of the build, so nothing else here would notice it being wrong. This
