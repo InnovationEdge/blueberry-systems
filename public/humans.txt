@@ -1,6 +1,6 @@
 /* TEAM */
 Founder & CEO: Irakli Kerdikoshvili
-  Site: https://blueberry.codes
+  Site: https://blueberrysystems.codes
   LinkedIn: https://www.linkedin.com/in/iraklikerdikoshvili/
   Location: Tbilisi, Georgia
 
@@ -11,8 +11,8 @@ Head of Engineering: Giorgi Menteshashvili
 Chief Legal Officer: Irakli Lomidze
 
 /* CONTACT */
-Email: info@blueberry.codes
-Careers: careers@blueberry.codes
+Email: info@blueberrysystems.codes
+Careers: careers@blueberrysystems.codes
 LinkedIn: https://www.linkedin.com/company/blueberry-systems/
 
 /* THANKS */

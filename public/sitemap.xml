@@ -3,240 +3,240 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/0.9">
   <url>
-    <loc>https://blueberry.codes/</loc>
+    <loc>https://blueberrysystems.codes/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/"/>
     <image:image>
-      <image:loc>https://blueberry.codes/og-image.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/og-image.png</image:loc>
       <image:title>Blueberry Systems · Software development company in Tbilisi</image:title>
       <image:caption>Software development company in Tbilisi, Georgia. A small senior team that ships production systems, not prototypes.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/favicon-512.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/favicon-512.png</image:loc>
       <image:title>Blueberry Systems brand mark</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/work/vybe.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/work/vybe.png</image:loc>
       <image:title>Vybe, short-form video app built by Blueberry Systems</image:title>
       <image:caption>The Vybe For You feed on iPhone, with the live tab, engagement rail and bottom navigation.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/work/knowhow.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/work/knowhow.png</image:loc>
       <image:title>KnowHow AI, legal assistant built by Blueberry Systems</image:title>
       <image:caption>The KnowHow AI landing page, an AI legal assistant answering from Georgian legislation and case law.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/work/insurance.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/work/insurance.png</image:loc>
       <image:title>Georgian Insurance, online insurance platform built by Blueberry Systems</image:title>
       <image:caption>The Georgian Insurance quote form, with departure and return dates and traveller count.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/work/reach.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/work/reach.png</image:loc>
       <image:title>Reach, multi-channel campaign platform built by Blueberry Systems</image:title>
       <image:caption>The Reach landing page: SMS, WhatsApp and Viber campaigns with Meta, Google and TikTok ad accounts in one place.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://blueberry.codes/work/direct.png</image:loc>
+      <image:loc>https://blueberrysystems.codes/work/direct.png</image:loc>
       <image:title>Direct, end-to-end encrypted messenger built by Blueberry Systems</image:title>
       <image:caption>The Direct chat list on mobile, with pinned conversations, unread badges and a status ring.</image:caption>
     </image:image>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ka/</loc>
+    <loc>https://blueberrysystems.codes/ka/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ru/</loc>
+    <loc>https://blueberrysystems.codes/ru/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/"/>
   </url>
 
   <!-- English service landing pages. Separately indexable. -->
   <url>
-    <loc>https://blueberry.codes/software-development/</loc>
+    <loc>https://blueberrysystems.codes/software-development/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/software-development/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/product-marketing/</loc>
+    <loc>https://blueberrysystems.codes/product-marketing/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-marketing/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/product-design/</loc>
+    <loc>https://blueberrysystems.codes/product-design/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-design/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/business-consulting/</loc>
+    <loc>https://blueberrysystems.codes/business-consulting/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/business-consulting/"/>
   </url>
 
   <!-- Georgian (KA) service landing pages. Full localized content. -->
   <url>
-    <loc>https://blueberry.codes/ka/software-development/</loc>
+    <loc>https://blueberrysystems.codes/ka/software-development/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/software-development/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ka/product-marketing/</loc>
+    <loc>https://blueberrysystems.codes/ka/product-marketing/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-marketing/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ka/product-design/</loc>
+    <loc>https://blueberrysystems.codes/ka/product-design/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-design/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ka/business-consulting/</loc>
+    <loc>https://blueberrysystems.codes/ka/business-consulting/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/business-consulting/"/>
   </url>
 
   <!-- Russian (RU) service landing pages. Full localized content. -->
   <url>
-    <loc>https://blueberry.codes/ru/software-development/</loc>
+    <loc>https://blueberrysystems.codes/ru/software-development/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/software-development/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/software-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/software-development/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ru/product-marketing/</loc>
+    <loc>https://blueberrysystems.codes/ru/product-marketing/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-marketing/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ru/product-design/</loc>
+    <loc>https://blueberrysystems.codes/ru/product-design/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/product-design/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/product-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/product-design/"/>
   </url>
 
   <url>
-    <loc>https://blueberry.codes/ru/business-consulting/</loc>
+    <loc>https://blueberrysystems.codes/ru/business-consulting/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blueberry.codes/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberry.codes/ka/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberry.codes/ru/business-consulting/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberry.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueberrysystems.codes/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://blueberrysystems.codes/ka/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blueberrysystems.codes/ru/business-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueberrysystems.codes/business-consulting/"/>
   </url>
 
   <!-- On-page anchor sections (lower priority, secondary signals) -->
   <url>
-    <loc>https://blueberry.codes/#portfolio</loc>
+    <loc>https://blueberrysystems.codes/#portfolio</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://blueberry.codes/#process</loc>
+    <loc>https://blueberrysystems.codes/#process</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blueberry.codes/#pricing</loc>
+    <loc>https://blueberrysystems.codes/#pricing</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://blueberry.codes/#careers</loc>
+    <loc>https://blueberrysystems.codes/#careers</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blueberry.codes/#faq</loc>
+    <loc>https://blueberrysystems.codes/#faq</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://blueberry.codes/#contact</loc>
+    <loc>https://blueberrysystems.codes/#contact</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

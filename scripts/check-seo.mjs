@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
-const ORIGIN = 'https://blueberry.codes';
+const ORIGIN = 'https://blueberrysystems.codes';
 
 /** What Google renders before cutting. Not hard limits, but past them the tail is wasted. */
 const TITLE_MAX = 60;

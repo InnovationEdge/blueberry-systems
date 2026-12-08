@@ -37,7 +37,7 @@ if (typeof window !== 'undefined') {
     'color:#8a8a93; font-family:ui-monospace,Menlo,monospace; padding:4px 0;',
   );
   console.info(
-    '%cReading console output? So do we, all day. info@blueberry.codes\n' +
+    '%cReading console output? So do we, all day. info@blueberrysystems.codes\n' +
     'Keys: w work · p pricing · c contact. The old code works too:\n' +
     'up up down down left right left right b a',
     'color:#8a8a93; font-family:ui-monospace,Menlo,monospace;',

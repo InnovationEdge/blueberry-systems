@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
-const ORIGIN = 'https://blueberry.codes';
+const ORIGIN = 'https://blueberrysystems.codes';
 /** Bumped when the home pages materially change, so crawlers re-fetch. */
 const LASTMOD = '2026-08-04';
 
@@ -108,7 +108,7 @@ function noscriptFor(code, L) {
         <ul style="margin:0 0 24px;padding-left:20px">
 ${links}
         </ul>
-        <p>${esc(L.getInTouch)}: <a href="mailto:info@blueberry.codes" style="color:#3b9eff">info@blueberry.codes</a> · <a href="tel:+995598449644" style="color:#3b9eff">+995 598 449 644</a></p>
+        <p>${esc(L.getInTouch)}: <a href="mailto:info@blueberrysystems.codes" style="color:#3b9eff">info@blueberrysystems.codes</a> · <a href="tel:+995598449644" style="color:#3b9eff">+995 598 449 644</a></p>
       </div>
     </noscript>`;
 }
@@ -134,7 +134,7 @@ if (!HREFLANG_BLOCK.test(entry)) throw new Error('hreflang block not found in en
 // Generated here so it cannot fall behind LOCALES the way a hand-kept list does.
 const ALL_LANGS = JSON.stringify(['en', ...codes.map((c) => LOCALES[c].htmlLang)])
   .replace(/","/g, '", "');
-const WEBSITE_LANGS = /("@id": "https:\/\/blueberry\.codes\/#website",[\s\S]{0,400}?"inLanguage": )\[[^\]]*\]/;
+const WEBSITE_LANGS = /("@id": "https:\/\/blueberrysystems\.codes\/#website",[\s\S]{0,400}?"inLanguage": )\[[^\]]*\]/;
 if (!WEBSITE_LANGS.test(entry)) throw new Error('WebSite inLanguage not found in entry');
 const withLangs = (html) => html.replace(WEBSITE_LANGS, `$1${ALL_LANGS}`);
 
@@ -227,7 +227,7 @@ const homeAlternates = [
 ].join('\n');
 
 // The English row carries the portfolio image entries; keep them.
-const rootRow = /( {2}<url>\s*<loc>https:\/\/blueberry\.codes\/<\/loc>[\s\S]*?)( {4}<image:image>)/;
+const rootRow = /( {2}<url>\s*<loc>https:\/\/blueberrysystems\.codes\/<\/loc>[\s\S]*?)( {4}<image:image>)/;
 if (!rootRow.test(sitemap)) throw new Error('sitemap root entry not found');
 sitemap = sitemap.replace(rootRow, (_m, head, tail) => {
   const kept = head.replace(/ {4}<xhtml:link[\s\S]*?\/>\n/g, '');
@@ -236,7 +236,7 @@ sitemap = sitemap.replace(rootRow, (_m, head, tail) => {
 
 // Drop every existing locale home row, then re-emit one per locale.
 sitemap = sitemap.replace(
-  / {2}<url>\s*<loc>https:\/\/blueberry\.codes\/\w{2}\/<\/loc>[\s\S]*?<\/url>\n\n/g,
+  / {2}<url>\s*<loc>https:\/\/blueberrysystems\.codes\/\w{2}\/<\/loc>[\s\S]*?<\/url>\n\n/g,
   '',
 );
 const localeRows = codes.map((c) => `  <url>

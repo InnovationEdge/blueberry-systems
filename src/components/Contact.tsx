@@ -89,13 +89,13 @@ export function Contact({ t }: { t: ReturnType<typeof getT> }) {
               </p>
               <div className="space-y-4 text-sm">
                 <a
-                  href="mailto:info@blueberry.codes"
+                  href="mailto:info@blueberrysystems.codes"
                   className="flex items-center gap-3 min-h-11 text-zinc-700 dark:text-zinc-300 hover:text-black dark:hover:text-white transition-colors group"
                 >
                   <span className="w-10 h-10 shrink-0 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors">
                     <Mail className="w-4 h-4 text-blue-600 dark:text-blue-300" />
                   </span>
-                  info@blueberry.codes
+                  info@blueberrysystems.codes
                 </a>
                 <div className="flex items-center gap-3 text-zinc-700 dark:text-zinc-300">
                   <span className="w-10 h-10 shrink-0 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center">
@@ -144,7 +144,7 @@ function ContactForm({ t }: { t: ReturnType<typeof getT> }) {
     setSending(true);
     setError('');
     try {
-      const res = await fetch('https://formsubmit.co/ajax/info@blueberry.codes', {
+      const res = await fetch('https://formsubmit.co/ajax/info@blueberrysystems.codes', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -170,7 +170,7 @@ function ContactForm({ t }: { t: ReturnType<typeof getT> }) {
         const body = encodeURIComponent(
           `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company}\nBudget: ${form.budget}\n\nMessage:\n${form.message}`,
         );
-        window.location.href = `mailto:info@blueberry.codes?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:info@blueberrysystems.codes?subject=${subject}&body=${body}`;
         setSent(true);
         setError('');
       }, 1500);

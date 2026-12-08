@@ -43,7 +43,7 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
                   <p className="text-[11px] text-zinc-700 dark:text-zinc-300 mt-0.5">{t.founderRoleLine}</p>
                 </div>
                 <a
-                  href="mailto:info@blueberry.codes"
+                  href="mailto:info@blueberrysystems.codes"
                   className="w-11 h-11 shrink-0 rounded-full bg-white text-black flex items-center justify-center hover:bg-zinc-200 transition-colors"
                   aria-label={`Email Irakli`}
                 >

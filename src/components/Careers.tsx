@@ -143,7 +143,7 @@ function ApplyModal({
                   formData.append('position', job || '');
                   if (form.resume) formData.append('attachment', form.resume);
                   try {
-                    await fetch('https://formsubmit.co/ajax/info@blueberry.codes', {
+                    await fetch('https://formsubmit.co/ajax/info@blueberrysystems.codes', {
                       method: 'POST',
                       body: formData,
                     });

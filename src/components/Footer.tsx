@@ -56,10 +56,10 @@ export function Footer({ t }: { t: ReturnType<typeof getT> }) {
           >
             LinkedIn
           </a>
-          <a href="mailto:info@blueberry.codes?subject=Terms" className={footerLinkMuted}>
+          <a href="mailto:info@blueberrysystems.codes?subject=Terms" className={footerLinkMuted}>
             {t.footerTerms}
           </a>
-          <a href="mailto:info@blueberry.codes?subject=Privacy" className={footerLinkMuted}>
+          <a href="mailto:info@blueberrysystems.codes?subject=Privacy" className={footerLinkMuted}>
             {t.footerPrivacy}
           </a>
         </div>
