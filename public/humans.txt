@@ -12,7 +12,7 @@ Chief Legal Officer: Irakli Lomidze
 
 /* CONTACT */
 Email: info@blueberrysystems.codes
-Careers: careers@blueberrysystems.codes
+Careers: info@blueberrysystems.codes
 LinkedIn: https://www.linkedin.com/company/blueberry-systems/
 
 /* THANKS */
