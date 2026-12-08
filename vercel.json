@@ -2,36 +2,36 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "blueberry.codes"
         }
       ],
-      "destination": "https://blueberrysystems.codes/:path*",
+      "destination": "https://blueberrysystems.codes/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.blueberry.codes"
         }
       ],
-      "destination": "https://blueberrysystems.codes/:path*",
+      "destination": "https://blueberrysystems.codes/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.blueberrysystems.codes"
         }
       ],
-      "destination": "https://blueberrysystems.codes/:path*",
+      "destination": "https://blueberrysystems.codes/$1",
       "permanent": true
     }
   ],
