@@ -45,7 +45,7 @@ export function Blog({ t }: { t: ReturnType<typeof getT> }) {
   );
 }
 
-const BB_COMPANY_LINKEDIN = 'https://www.linkedin.com/company/blueberry-systems/';
+const BB_COMPANY_LINKEDIN = 'https://www.linkedin.com/company/blueberrycodes/';
 
 export function Team({ t }: { t: ReturnType<typeof getT> }) {
   const members = [

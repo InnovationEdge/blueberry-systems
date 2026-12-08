@@ -49,7 +49,7 @@ export function Footer({ t }: { t: ReturnType<typeof getT> }) {
             humans.txt
           </a>
           <a
-            href="https://www.linkedin.com/company/blueberry-systems/"
+            href="https://www.linkedin.com/company/blueberrycodes/"
             target="_blank"
             rel="noopener noreferrer"
             className={footerLinkMuted}
