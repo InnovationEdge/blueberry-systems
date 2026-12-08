@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type CSSProperties } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, X } from 'lucide-react';
 import { MagneticButton } from './primitives';
@@ -214,23 +214,23 @@ export function ProjectModal({
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3 + mi * 0.06, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
                         className="border border-zinc-200 dark:border-white/[0.06] rounded-2xl p-5 bg-zinc-50 dark:bg-white/[0.015]">
-                        <p className="text-2xl md:text-3xl font-bold tracking-tight" style={{ color: p.accent }}>
+                        <p className="text-2xl md:text-3xl font-bold tracking-tight [color:color-mix(in_oklab,var(--acc)_75%,black)] dark:[color:var(--acc)]" style={{ '--acc': p.accent } as CSSProperties}>
                           {m.value}
                         </p>
-                        <p className="text-[11px] text-zinc-600 dark:text-zinc-500 mt-2 uppercase tracking-[0.18em]">{m.label}</p>
+                        <p className="text-[11px] text-zinc-600 dark:text-zinc-400 mt-2 uppercase tracking-[0.18em]">{m.label}</p>
                       </motion.div>
                     ))}
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-10 mb-12">
                     <div>
-                      <h3 className="text-[11px] text-blue-400 font-semibold uppercase tracking-[0.28em] mb-3">
+                      <h3 className="text-[11px] text-[color:var(--bb-berry)] dark:text-blue-400 font-semibold uppercase tracking-[0.28em] mb-3">
                         {t.challenge}
                       </h3>
                       <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">{localizedChallenge}</p>
                     </div>
                     <div>
-                      <h3 className="text-[11px] text-blue-400 font-semibold uppercase tracking-[0.28em] mb-3">
+                      <h3 className="text-[11px] text-[color:var(--bb-berry)] dark:text-blue-400 font-semibold uppercase tracking-[0.28em] mb-3">
                         {t.solution}
                       </h3>
                       <p className="text-zinc-700 dark:text-zinc-300 leading-relaxed">{localizedSolution}</p>
@@ -238,7 +238,7 @@ export function ProjectModal({
                   </div>
 
                   <div className="mb-12">
-                    <h3 className="text-[11px] text-blue-400 font-semibold uppercase tracking-[0.28em] mb-4">
+                    <h3 className="text-[11px] text-[color:var(--bb-berry)] dark:text-blue-400 font-semibold uppercase tracking-[0.28em] mb-4">
                       {t.techStack}
                     </h3>
                     <div className="flex flex-wrap gap-2">
@@ -254,7 +254,7 @@ export function ProjectModal({
                   </div>
 
                   <div className="mb-12">
-                    <h3 className="text-[11px] text-blue-400 font-semibold uppercase tracking-[0.28em] mb-4">
+                    <h3 className="text-[11px] text-[color:var(--bb-berry)] dark:text-blue-400 font-semibold uppercase tracking-[0.28em] mb-4">
                       {t.results}
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
@@ -267,7 +267,7 @@ export function ProjectModal({
                   </div>
 
                   <div className="pt-8 border-t border-zinc-200 dark:border-white/[0.06] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                    <p className="text-sm text-zinc-600 dark:text-zinc-500">{t.interestedProject}</p>
+                    <p className="text-sm text-zinc-600 dark:text-zinc-400">{t.interestedProject}</p>
                     <MagneticButton
                       href="#contact"
                       onClick={onClose}

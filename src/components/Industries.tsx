@@ -22,14 +22,14 @@ export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; o
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
             <div>
-              <SectionEyebrow num="·" label={t.industriesEyebrow} />
+              <SectionEyebrow num="00" label={t.industriesEyebrow} />
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight max-w-xl text-zinc-700 dark:text-zinc-300">
                 {t.industriesTitle1}{' '}
                 <span className="text-black dark:text-white">{t.industriesTitleAccent}</span>{' '}
                 {t.industriesTitle2}
               </h2>
             </div>
-            <p className="text-xs text-zinc-600 font-mono uppercase tracking-[0.22em] max-w-xs">
+            <p className="text-xs text-zinc-600 dark:text-zinc-400 font-mono uppercase tracking-[0.22em] max-w-xs md:text-right">
               {t.industriesNote}
             </p>
           </div>
@@ -62,7 +62,7 @@ export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; o
                     className="w-2 h-2 rounded-full transition-[box-shadow,transform] duration-300 group-hover:shadow-[0_0_12px] group-hover:scale-125"
                     style={{ backgroundColor: s.accent, ['--tw-shadow-color' as string]: s.accent }}
                   />
-                  <span className="font-mono text-[11px] text-zinc-600 uppercase tracking-[0.16em] sm:tracking-[0.2em]">
+                  <span className="font-mono text-[11px] text-zinc-600 dark:text-zinc-400 uppercase tracking-[0.16em] sm:tracking-[0.2em]">
                     {s.codename}
                   </span>
                 </div>
@@ -71,7 +71,7 @@ export function Industries({ t, onOpenProject }: { t: ReturnType<typeof getT>; o
                     153, "Telekommunikation" 153, "Telecomunicazioni" 140, so
                     all three painted outside the tile. English "Telecom" fits,
                     which is why the layout looked fine when it was written. */}
-                <p className="text-base font-bold tracking-tight text-black dark:text-white group-hover:text-zinc-800 dark:text-zinc-200 transition-colors hyphens-auto break-words">
+                <p className="text-base font-bold tracking-tight mt-auto text-black dark:text-white group-hover:text-zinc-800 dark:group-hover:text-zinc-200 transition-colors hyphens-auto break-words">
                   {labels[s.name] ?? s.name}
                 </p>
               </a>

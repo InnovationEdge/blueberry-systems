@@ -194,7 +194,7 @@ export function CursorSpotlight({ color = 'rgba(59,130,246,0.15)' }: { color?: s
 export function SectionEyebrow({ num, label, center = false }: { num: string; label: string; center?: boolean }) {
   return (
     <p
-      className={`text-blue-400 text-[11px] font-semibold uppercase tracking-[0.28em] mb-4 flex items-center gap-2.5 ${
+      className={`text-[color:var(--bb-berry)] dark:text-blue-400 text-[11px] font-semibold uppercase tracking-[0.28em] mb-4 flex items-center gap-2.5 ${
         center ? 'justify-center' : ''
       }`}
     >

@@ -141,6 +141,14 @@ html[data-magicui-theme-vt] ::view-transition-new(root) {
   mask-image: radial-gradient(ellipse 90% 75% at 22% 38%, black 20%, transparent 78%);
 }
 
+/* Full-bleed section tints fade in and out at the section edges instead of
+   starting and stopping on a straight line, which on black read as stacked
+   slabs and on white as pasted rectangles. Decorative wrappers only. */
+.fade-y {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+}
+
 /* ─── Glow effects ─── */
 .glow-blue-strong {
   box-shadow: 0 0 60px rgba(59, 130, 246, 0.20), 0 0 120px rgba(59, 130, 246, 0.08);
@@ -166,11 +174,16 @@ html[data-magicui-theme-vt] ::view-transition-new(root) {
 .glow-border:hover::after { opacity: 1; }
 
 /* ─── Focus rings ─── */
+/* On the brand token at full strength. The previous 50% blue ring measured
+   1.85:1 on white and 2.1:1 on black, under the 3:1 WCAG 1.4.11 asks of a
+   focus indicator; input focus was 1.2 to 1.6:1. Unlayered on purpose, so
+   these beat the layered focus utilities on every form without per-file edits. */
 input:focus, textarea:focus, select:focus {
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.18), 0 0 24px rgba(59, 130, 246, 0.08);
+  border-color: var(--bb-berry);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--bb-berry) 20%, transparent);
 }
 button:focus-visible, a:focus-visible {
-  outline: 2px solid rgba(59, 130, 246, 0.5);
+  outline: 2px solid var(--bb-berry);
   outline-offset: 2px;
   border-radius: 4px;
 }

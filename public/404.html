@@ -9,12 +9,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=6" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=6" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
-    <meta name="theme-color" content="#050507" />
+    <meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
     <link rel="stylesheet" href="/landing.css" />
     <style>
       /* The 404 is the one page a developer prospect is guaranteed to judge in
-         half a second, so it speaks the audience's language: a terminal. Page
-         stays dark-only like the rest of landing.css. */
+         half a second, so it speaks the audience's language: a terminal. The
+         page follows the visitor's colour scheme like the rest of landing.css;
+         the terminal itself stays dark in both (.term hardcodes #0a0a0d). */
       .center { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; }
       .center h1 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 28px 0 8px; text-align: center; }
       .center > p { max-width: 460px; margin-bottom: 8px; text-align: center; }
@@ -41,7 +43,7 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
       <a href="/" class="brand">
-        <img src="/logo-mark-white.svg" alt="" aria-hidden="true" />
+        <picture><source srcset="/logo-mark-blue.svg" media="(prefers-color-scheme: light)" /><img src="/logo-mark-white.svg" alt="" aria-hidden="true" width="36" height="36" /></picture>
         Blueberry
       </a>
       <a href="/" class="back">← Home</a>

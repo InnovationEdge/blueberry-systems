@@ -123,6 +123,14 @@ for (const p of pages) {
     }
   }
 
+  // 9a. Review and rating markup must describe reviews the page shows. Three
+  //     landing pages carried "aggregateRating" 4.9 from 22 ratings with no
+  //     review anywhere on the page and no source for the figure; Google treats
+  //     that as spammy structured data and can apply a manual action to the
+  //     whole site. The home page had the same fault removed earlier.
+  if (/"aggregateRating"|"@type":\s*"(Review|AggregateRating)"/.test(html))
+    fail(file, 'review/rating structured data with no visible on-page reviews');
+
   // 9. JSON-LD that does not parse is invisible to Google and silent in review.
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   blocks.forEach((m, i) => {

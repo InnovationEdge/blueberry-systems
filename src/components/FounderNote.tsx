@@ -12,11 +12,11 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
 
   return (
     <section ref={ref} className="py-28 md:py-40 relative overflow-hidden">
-      <div className="absolute inset-0 pointer-events-none">
+      <div className="absolute inset-0 pointer-events-none fade-y">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] rounded-full bg-blue-500/[0.04] blur-[180px]" />
       </div>
 
-      <div className="relative max-w-[1400px] mx-auto px-6 md:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div className="relative max-w-[1440px] mx-auto px-6 md:px-16 xl:px-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         {/* Portrait — left, 5 cols, with parallax */}
         <div className="lg:col-span-5 order-2 lg:order-1">
           <Reveal>
@@ -37,10 +37,10 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
 
               {/* Floating identity card */}
-              <div className="absolute bottom-5 left-5 right-5 backdrop-blur-xl bg-black/40 border border-zinc-400/70 dark:border-white/[0.12] rounded-2xl p-4 flex items-center justify-between">
+              <div className="absolute bottom-5 left-5 right-5 backdrop-blur-xl bg-black/40 border border-white/[0.12] rounded-2xl p-4 flex items-center justify-between">
                 <div>
                   <p className="text-sm font-bold tracking-tight text-white">Irakli Kerdikoshvili</p>
-                  <p className="text-[11px] text-zinc-700 dark:text-zinc-300 mt-0.5">{t.founderRoleLine}</p>
+                  <p className="text-[11px] text-zinc-300 mt-0.5">{t.founderRoleLine}</p>
                 </div>
                 <a
                   href="mailto:info@blueberrysystems.codes"
@@ -52,7 +52,7 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
               </div>
 
               {/* Tag */}
-              <div className="absolute top-5 left-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-sm border border-black/[0.15] dark:border-white/[0.15]">
+              <div className="absolute top-5 left-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-sm border border-white/[0.15]">
                 <span className="relative flex w-1.5 h-1.5">
                   <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
                   <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-400" />
@@ -68,7 +68,7 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
         {/* Note — right, 7 cols */}
         <div className="lg:col-span-7 order-1 lg:order-2">
           <Reveal delay={0.1}>
-            <SectionEyebrow num="00" label={t.founderEyebrow} />
+            <SectionEyebrow num="03" label={t.founderEyebrow} />
           </Reveal>
 
           <Reveal delay={0.15}>
@@ -99,7 +99,7 @@ export function FounderNote({ t }: { t: ReturnType<typeof getT> }) {
               <p className="text-3xl md:text-4xl text-black dark:text-white tracking-tight leading-none font-semibold">
                 Irakli K.
               </p>
-              <p className="text-[11px] text-zinc-600 dark:text-zinc-500 mt-2 uppercase tracking-[0.24em] font-mono">
+              <p className="text-[11px] text-zinc-600 dark:text-zinc-400 mt-2 uppercase tracking-[0.24em] font-mono">
                 {t.founderSigLine}
               </p>
             </div>

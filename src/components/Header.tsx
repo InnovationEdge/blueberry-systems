@@ -65,7 +65,7 @@ export function Header({
             : 'bg-white/40 dark:bg-black/40 backdrop-blur-md lg:bg-transparent lg:backdrop-blur-0'
         }`}
       >
-        <div className="w-full px-6 md:px-10 h-[64px] md:h-[88px] flex items-center">
+        <div className="w-full max-w-[2000px] mx-auto px-6 md:px-10 xl:px-24 h-[64px] md:h-[88px] flex items-center">
           <a href="/" className="shrink-0 mr-8 flex items-center gap-2.5 min-h-11 -my-1">
             <Logo />
           </a>
@@ -114,7 +114,7 @@ export function Header({
                           key={l}
                           onClick={() => { setLang(l); setShowLang(false); }}
                           className={`block w-full px-4 py-2.5 text-xs text-left transition-colors ${
-                            lang === l ? 'bg-blue-600/15 text-blue-400' : 'text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-white/5 hover:text-black dark:hover:text-white'
+                            lang === l ? 'bg-blue-600/15 text-blue-600 dark:text-blue-400' : 'text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-white/5 hover:text-black dark:hover:text-white'
                           }`}
                         >
                           {l}

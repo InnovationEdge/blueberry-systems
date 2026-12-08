@@ -18,9 +18,9 @@ export function Careers({ t }: { t: ReturnType<typeof getT> }) {
   return (
     <>
       <section id="careers" className="py-24 md:py-36">
-        <div className="max-w-[1400px] mx-auto px-6 md:px-16">
+        <div className="max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24">
           <Reveal>
-            <SectionEyebrow num="08" label={t.joinUs} />
+            <SectionEyebrow num="09" label={t.joinUs} />
             <h2 className="text-4xl md:text-6xl font-extrabold tracking-[-0.035em] mb-4">
               {t.careersTitle}
             </h2>
@@ -32,18 +32,18 @@ export function Careers({ t }: { t: ReturnType<typeof getT> }) {
               <Reveal key={i} delay={i * 0.05}>
                 <button
                   onClick={() => setApplyJob(j.title)}
-                  className="w-full flex items-center justify-between p-6 border border-zinc-200 dark:border-white/[0.06] rounded-2xl hover:border-blue-500/30 hover:bg-blue-600/[0.04] transition-all group text-left"
+                  className="w-full flex items-center justify-between gap-4 p-6 border border-zinc-200 dark:border-white/[0.06] rounded-2xl hover:border-blue-500/30 hover:bg-blue-600/[0.04] transition-all group text-left"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 min-w-0">
                     <h3 className="font-semibold text-base group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
                       {j.title}
                     </h3>
-                    <span className="text-[11px] text-zinc-600 dark:text-zinc-500 bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.06] px-3 py-1 rounded-full font-mono uppercase tracking-wider">
+                    <span className="self-start sm:self-auto text-[11px] text-zinc-600 dark:text-zinc-400 bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.06] px-3 py-1 rounded-full font-mono uppercase tracking-wider">
                       {j.dept}
                     </span>
                   </div>
                   <div className="flex items-center gap-4 shrink-0">
-                    <span className="text-xs text-zinc-600 dark:text-zinc-500">{j.type}</span>
+                    <span className="text-xs text-zinc-600 dark:text-zinc-400">{j.type}</span>
                     <span className="text-xs text-blue-600 dark:text-blue-300 font-medium opacity-0 group-hover:opacity-100 transition-opacity hidden sm:inline">
                       {t.applyNow}
                     </span>
@@ -126,10 +126,10 @@ function ApplyModal({
             {sent ? (
               <div className="text-center py-8">
                 <div className="w-16 h-16 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mx-auto mb-5">
-                  <Check className="w-7 h-7 text-emerald-400" />
+                  <Check className="w-7 h-7 text-emerald-600 dark:text-emerald-400" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">{t.applySent}</h3>
-                <p className="text-sm text-zinc-600 dark:text-zinc-500 max-w-xs mx-auto">{t.applySentDesc}</p>
+                <p className="text-sm text-zinc-600 dark:text-zinc-400 max-w-xs mx-auto">{t.applySentDesc}</p>
               </div>
             ) : (
               <form
@@ -156,7 +156,7 @@ function ApplyModal({
                 className="space-y-5"
               >
                 <div>
-                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-500 mb-2">
+                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-400 mb-2">
                     {t.applyName}
                   </label>
                   <input
@@ -168,7 +168,7 @@ function ApplyModal({
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-500 mb-2">
+                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-400 mb-2">
                     {t.applyEmail}
                   </label>
                   <input
@@ -180,7 +180,7 @@ function ApplyModal({
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-500 mb-2">
+                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-400 mb-2">
                     {t.applyPosition}
                   </label>
                   <input
@@ -191,7 +191,7 @@ function ApplyModal({
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-500 mb-2">
+                  <label className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-400 mb-2">
                     {t.applyResume}
                   </label>
                   <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-zinc-300/70 dark:border-white/[0.08] rounded-xl cursor-pointer hover:border-blue-500/30 transition-colors bg-zinc-100/60 dark:bg-white/[0.02]">
@@ -199,7 +199,7 @@ function ApplyModal({
                     <span className="text-xs text-zinc-600 dark:text-zinc-400">
                       {form.resume ? form.resume.name : t.applyDragDrop}
                     </span>
-                    <span className="text-[10px] text-zinc-600 mt-1">{t.fileHint}</span>
+                    <span className="text-[10px] text-zinc-600 dark:text-zinc-400 mt-1">{t.fileHint}</span>
                     <input
                       type="file"
                       accept=".pdf,.doc,.docx"

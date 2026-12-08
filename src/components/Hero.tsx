@@ -22,7 +22,7 @@ export function Hero({ t }: { t: ReturnType<typeof getT> }) {
   const orbY = useTransform(scrollYProgress, [0, 1], [0, -120]);
 
   return (
-    <section ref={heroRef} className="relative min-h-[100svh] flex items-center overflow-hidden">
+    <section ref={heroRef} className="relative min-h-[calc(100svh-64px)] md:min-h-[100svh] flex items-center overflow-hidden">
       <CursorSpotlight color="rgba(99,168,255,0.18)" />
 
       {/* Background layers */}
@@ -80,7 +80,7 @@ export function Hero({ t }: { t: ReturnType<typeof getT> }) {
             <span className="block leading-[1.1] py-2">
               <KineticWords
                 words={t.heroWords as unknown as string[]}
-                className="bg-gradient-to-br from-blue-500 via-cyan-400 to-violet-500 dark:from-blue-400 dark:via-sky-300 dark:to-violet-400 bg-clip-text text-transparent"
+                className="bg-gradient-to-br from-blue-600 via-cyan-600 to-violet-600 dark:from-blue-400 dark:via-sky-300 dark:to-violet-400 bg-clip-text text-transparent"
               />
             </span>
             <span
@@ -104,23 +104,23 @@ export function Hero({ t }: { t: ReturnType<typeof getT> }) {
               </motion.p>
             </div>
 
-            <div className="lg:col-span-5 flex flex-col items-start gap-5">
+            <div className="lg:col-span-5 flex flex-col items-stretch sm:items-start xl:items-end gap-5">
               <motion.div
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.35 }}
-                className="flex flex-col sm:flex-row items-start gap-3"
+                className="flex flex-col sm:flex-row items-stretch sm:items-start gap-3"
               >
                 <MagneticButton
                   href="#contact"
-                  className="group px-8 py-4 bg-black text-white dark:bg-white dark:text-black rounded-full font-semibold text-[15px] inline-flex items-center gap-2.5 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-2xl shadow-blue-500/10"
+                  className="group px-8 py-4 bg-black text-white dark:bg-white dark:text-black rounded-full font-semibold text-[15px] inline-flex items-center justify-center gap-2.5 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-2xl shadow-blue-500/10"
                 >
                   {t.heroCta}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                 </MagneticButton>
                 <a
                   href="#portfolio"
-                  className="group px-8 py-4 border border-zinc-400/80 dark:border-white/[0.14] text-black dark:text-white rounded-full text-[15px] font-medium hover:border-black/30 dark:hover:border-white/30 hover:bg-zinc-100 dark:hover:bg-white/[0.04] active:scale-[0.98] transition-all inline-flex items-center gap-2.5"
+                  className="group px-8 py-4 border border-zinc-400/80 dark:border-white/[0.14] text-black dark:text-white rounded-full text-[15px] font-medium hover:border-black/30 dark:hover:border-white/30 hover:bg-zinc-100 dark:hover:bg-white/[0.04] active:scale-[0.98] transition-all inline-flex items-center justify-center gap-2.5"
                 >
                   {t.heroExplore}
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -145,7 +145,7 @@ export function Hero({ t }: { t: ReturnType<typeof getT> }) {
                     <span className="font-mono text-lg sm:text-xl font-bold tracking-tight text-black dark:text-white">
                       {m.value}
                     </span>
-                    <span className="text-[11px] text-zinc-600 dark:text-zinc-500 uppercase tracking-[0.18em] font-medium whitespace-nowrap">
+                    <span className="text-[11px] text-zinc-600 dark:text-zinc-400 uppercase tracking-[0.18em] font-medium whitespace-nowrap">
                       {m.label} · {p.title}
                     </span>
                   </span>

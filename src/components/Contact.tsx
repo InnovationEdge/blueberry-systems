@@ -70,17 +70,17 @@ export function FAQ({ t }: { t: ReturnType<typeof getT> }) {
 export function Contact({ t }: { t: ReturnType<typeof getT> }) {
   return (
     <section id="contact" className="py-24 md:py-36 relative overflow-hidden">
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 fade-y">
         <div className="absolute inset-0 bg-gradient-to-br from-blue-600/[0.06] via-transparent to-violet-600/[0.06]" />
         <FloatingOrb className="absolute top-[10%] right-[12%] w-[520px] h-[520px] bg-blue-600/[0.10] rounded-full blur-[140px]" />
         <FloatingOrb className="absolute bottom-[10%] left-[8%] w-[320px] h-[320px] bg-violet-600/[0.06] rounded-full blur-[110px]" />
       </div>
 
-      <div className="relative max-w-[1400px] mx-auto px-6 md:px-16">
+      <div className="relative max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24">
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16 items-start">
           <div className="lg:col-span-2">
             <Reveal>
-              <SectionEyebrow num="09" label={t.getInTouch} />
+              <SectionEyebrow num="10" label={t.getInTouch} />
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] mb-6 whitespace-pre-line">
                 {t.contactTitle}
               </h2>
@@ -210,7 +210,7 @@ function ContactForm({ t }: { t: ReturnType<typeof getT> }) {
       className="border border-zinc-300/70 dark:border-white/[0.08] bg-white dark:bg-zinc-950/70 backdrop-blur-xl rounded-3xl p-8 md:p-10 space-y-5"
     >
       {error && (
-        <div className="p-3 bg-amber-500/10 border border-amber-500/20 rounded-xl text-sm text-amber-300">
+        <div className="p-3 bg-amber-500/10 border border-amber-500/20 rounded-xl text-sm text-amber-800 dark:text-amber-300">
           {error}
         </div>
       )}
@@ -296,7 +296,7 @@ function ContactForm({ t }: { t: ReturnType<typeof getT> }) {
       >
         {sending ? (
           <>
-            <span className="w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin" />
+            <span className="w-4 h-4 border-2 border-white/30 border-t-white dark:border-black/30 dark:border-t-black rounded-full animate-spin" />
             {t.contactSending}
           </>
         ) : (
@@ -319,7 +319,7 @@ function ContactForm({ t }: { t: ReturnType<typeof getT> }) {
 function FormField({ label, children }: { label: string; children: ReactNode }) {
   return (
     <label className="block">
-      <span className="block text-[10px] font-semibold text-zinc-600 dark:text-zinc-500 mb-2 uppercase tracking-[0.22em]">
+      <span className="block text-[10px] font-semibold text-zinc-600 dark:text-zinc-400 mb-2 uppercase tracking-[0.22em]">
         {label}
       </span>
       {children}

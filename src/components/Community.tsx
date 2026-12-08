@@ -10,11 +10,11 @@ export function Blog({ t }: { t: ReturnType<typeof getT> }) {
 
   return (
     <section className="py-24 md:py-36">
-      <div className="max-w-[1600px] mx-auto px-6 md:px-16 xl:px-24">
+      <div className="max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24">
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
             <div>
-              <SectionEyebrow num="06" label={t.insights} />
+              <SectionEyebrow num="07" label={t.insights} />
               <h2 className="text-4xl md:text-6xl font-extrabold tracking-[-0.035em]">{t.blogTitle}</h2>
             </div>
           </div>
@@ -30,7 +30,7 @@ export function Blog({ t }: { t: ReturnType<typeof getT> }) {
                 <h3 className="text-xl font-bold mb-4 tracking-tight flex-1">
                   {post.title}
                 </h3>
-                <div className="flex items-center justify-between text-[11px] text-zinc-600 dark:text-zinc-500 pt-4 border-t border-zinc-200 dark:border-white/[0.06] font-mono">
+                <div className="flex items-center justify-between text-[11px] text-zinc-600 dark:text-zinc-400 pt-4 border-t border-zinc-200 dark:border-white/[0.06] font-mono">
                   <span>{post.date}</span>
                   <span>
                     {post.read} {t.minRead}
@@ -94,7 +94,7 @@ export function Team({ t }: { t: ReturnType<typeof getT> }) {
         <Reveal>
           <div className="grid md:grid-cols-2 gap-10 items-end mb-14">
             <div>
-              <SectionEyebrow num="07" label={t.ourTeam} />
+              <SectionEyebrow num="08" label={t.ourTeam} />
               <h2 className="text-4xl md:text-6xl font-extrabold tracking-[-0.035em]">{t.teamTitle}</h2>
             </div>
             <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed text-lg max-w-xl">{t.teamDesc}</p>
@@ -144,7 +144,7 @@ export function Team({ t }: { t: ReturnType<typeof getT> }) {
                   <h3 className="font-semibold text-sm tracking-tight mb-1 line-clamp-1 w-full px-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
                     {m.name}
                   </h3>
-                  <p className="text-xs text-zinc-600 dark:text-zinc-500 line-clamp-1 w-full px-1">
+                  <p className="text-xs text-zinc-600 dark:text-zinc-400 line-clamp-1 w-full px-1">
                     {m.role}
                   </p>
                 </div>
@@ -181,7 +181,7 @@ export function Partners({ t }: { t: ReturnType<typeof getT> }) {
     <section className="py-20 md:py-28">
       <div className="max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24 mb-10">
         <Reveal>
-          <p className="text-center text-zinc-600 dark:text-zinc-500 text-[11px] uppercase tracking-[0.32em] font-medium mb-3">
+          <p className="text-center text-zinc-600 dark:text-zinc-400 text-[11px] uppercase tracking-[0.32em] font-medium mb-3">
             {t.partners}
           </p>
           <h2 className="text-3xl md:text-5xl font-extrabold tracking-[-0.03em] text-center max-w-3xl mx-auto">
@@ -193,17 +193,17 @@ export function Partners({ t }: { t: ReturnType<typeof getT> }) {
       {/* Static wrap, third auto-scroller removed: a strip people try to READ
           kept moving away from them, and the hover borders promised a click
           that goes nowhere. */}
-      <div className="flex flex-wrap justify-center gap-3 max-w-[1200px] mx-auto px-6">
+      <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 lg:grid lg:grid-cols-3 xl:grid-cols-4 max-w-[1200px] mx-auto px-6">
           {partners.map((p) => (
             <div
               key={p.name}
-              className="inline-flex items-center gap-3 px-6 py-3 rounded-2xl border border-zinc-200 dark:border-white/[0.06] bg-zinc-50 dark:bg-white/[0.015] whitespace-nowrap"
+              className="flex flex-col items-center justify-center gap-1 px-4 py-3 sm:inline-flex sm:flex-row sm:gap-3 sm:px-6 rounded-2xl border border-zinc-200 dark:border-white/[0.06] bg-zinc-50 dark:bg-white/[0.015] whitespace-nowrap"
             >
               <span className="text-[15px] md:text-base font-bold tracking-tight text-black dark:text-white">
                 {p.name}
               </span>
-              <span className="w-px h-4 bg-black/[0.12] dark:bg-white/[0.12]" />
-              <span className="text-[10px] uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-500 font-mono">
+              <span className="hidden sm:block w-px h-4 bg-black/[0.12] dark:bg-white/[0.12]" />
+              <span className="text-[10px] uppercase tracking-[0.2em] text-zinc-600 dark:text-zinc-400 font-mono">
                 {p.tier}
               </span>
             </div>

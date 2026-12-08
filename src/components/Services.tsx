@@ -47,7 +47,7 @@ export function Services({ t, lang }: { t: ReturnType<typeof getT>; lang: string
                 {t.servicesTitle}
               </h2>
             </div>
-            <p className="text-zinc-600 dark:text-zinc-500 text-base md:text-lg max-w-md leading-relaxed">{t.servicesDesc}</p>
+            <p className="text-zinc-600 dark:text-zinc-400 text-base md:text-lg max-w-md leading-relaxed">{t.servicesDesc}</p>
           </div>
         </Reveal>
 
@@ -74,7 +74,7 @@ export function Services({ t, lang }: { t: ReturnType<typeof getT>; lang: string
                 <ScaleIn delay={i * 0.05} className="h-full">
                   <a
                     href={href}
-                    className={`group relative h-full flex flex-col rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-white/[0.02] hover:border-zinc-400 dark:hover:border-white/[0.18] hover:-translate-y-1 hover:shadow-2xl hover:shadow-black/5 dark:hover:shadow-black/40 active:scale-[0.99] ${isFeature ? 'p-8 sm:p-10 lg:p-12' : 'p-7 sm:p-8'} transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500`}
+                    className={`group relative h-full flex flex-col rounded-2xl border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-white/[0.02] hover:border-zinc-400 dark:hover:border-white/[0.18] hover:-translate-y-1 hover:shadow-2xl hover:shadow-black/5 dark:hover:shadow-black/40 active:scale-[0.99] ${isFeature ? 'p-7 sm:p-10 lg:p-12' : 'p-7 sm:p-8'} transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500`}
                   >
                     {/* Icon — large, bold, accent-colored */}
                     <div
@@ -125,7 +125,7 @@ export function Services({ t, lang }: { t: ReturnType<typeof getT>; lang: string
 
                     {/* Learn-more arrow — anchors the card visually + crawlable internal link */}
                     <span
-                      className="mt-auto inline-flex items-center gap-1.5 text-[12px] font-medium opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-300"
+                      className="mt-auto inline-flex items-center gap-1.5 text-[12px] font-medium opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 pointer-coarse:opacity-100 pointer-coarse:translate-y-0 transition-all duration-300"
                       style={{ color: accent }}
                     >
                       {t.learnMore} <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -155,7 +155,7 @@ export function TechStrip({ t }: { t: ReturnType<typeof getT> }) {
     <section className="py-16 md:py-20 border-y border-zinc-200/60 dark:border-white/[0.04]">
       <div className="max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24 mb-8">
         <Reveal>
-          <p className="text-center text-zinc-600 dark:text-zinc-500 text-[11px] uppercase tracking-[0.32em] font-medium">
+          <p className="text-center text-zinc-600 dark:text-zinc-400 text-[11px] uppercase tracking-[0.32em] font-medium">
             {t.techTitle}
           </p>
         </Reveal>
@@ -167,7 +167,7 @@ export function TechStrip({ t }: { t: ReturnType<typeof getT> }) {
               key={tech.name}
               className="inline-flex items-center gap-3 px-5 py-3 rounded-full border border-zinc-200/70 dark:border-white/[0.05] bg-zinc-50 dark:bg-white/[0.015] whitespace-nowrap"
             >
-              <span className="w-2 h-2 rounded-full" style={{ backgroundColor: tech.color, boxShadow: `0 0 10px ${tech.color}55` }} />
+              <span className="w-2 h-2 rounded-full border border-black/15 dark:border-white/15" style={{ backgroundColor: tech.color, boxShadow: `0 0 10px ${tech.color}55` }} />
               <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">{tech.name}</span>
             </div>
           ))}
@@ -181,7 +181,7 @@ export function TechStrip({ t }: { t: ReturnType<typeof getT> }) {
               key={`r-${tech.name}`}
               className="inline-flex items-center gap-3 px-5 py-3 rounded-full border border-zinc-200/70 dark:border-white/[0.05] bg-zinc-50 dark:bg-white/[0.015] whitespace-nowrap"
             >
-              <span className="w-2 h-2 rounded-full" style={{ backgroundColor: tech.color }} />
+              <span className="w-2 h-2 rounded-full border border-black/15 dark:border-white/15" style={{ backgroundColor: tech.color, boxShadow: `0 0 10px ${tech.color}55` }} />
               <span className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">{tech.name}</span>
             </div>
           ))}
@@ -223,7 +223,7 @@ export function Process({ t }: { t: ReturnType<typeof getT> }) {
                   </span>
                 </div>
                 <h3 className="text-2xl font-bold mb-3 tracking-tight">{p.title}</h3>
-                <p className="text-sm text-zinc-600 dark:text-zinc-500 leading-relaxed max-w-xs mx-auto">{p.desc}</p>
+                <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-xs mx-auto">{p.desc}</p>
               </div>
             </ScaleIn>
           ))}

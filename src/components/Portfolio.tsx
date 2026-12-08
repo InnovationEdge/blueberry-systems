@@ -84,11 +84,11 @@ export function Portfolio({ t, onOpen }: { t: ReturnType<typeof getT>; onOpen: (
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <div>
-              <SectionEyebrow num="03" label={t.selectedWork} />
+              <SectionEyebrow num="04" label={t.selectedWork} />
               <h2 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-[-0.035em] max-w-3xl">
                 {t.portfolioTitle}
               </h2>
-              <p className="text-zinc-600 dark:text-zinc-500 mt-4 max-w-md text-base">
+              <p className="text-zinc-600 dark:text-zinc-400 mt-4 max-w-md text-base">
                 {t.portfolioSubtitle}
               </p>
             </div>
@@ -152,11 +152,11 @@ export function Portfolio({ t, onOpen }: { t: ReturnType<typeof getT>; onOpen: (
                       >
                         {localizedCategory}
                       </span>
-                      <span className="text-[10px] text-zinc-600 font-mono">{p.year}</span>
+                      <span className="text-[10px] text-zinc-600 dark:text-zinc-400 font-mono">{p.year}</span>
                     </div>
                     <h3 className="text-xl font-bold mb-2 tracking-tight">{p.title}</h3>
-                    <p className="text-sm text-zinc-600 dark:text-zinc-500 leading-relaxed mb-5 flex-1">{localizedDesc}</p>
-                    <div className="flex items-center justify-between text-[12px] text-zinc-600 dark:text-zinc-500 pt-4 border-t border-zinc-200 dark:border-white/[0.06] group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
+                    <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed mb-5 flex-1">{localizedDesc}</p>
+                    <div className="flex items-center justify-between text-[12px] text-zinc-600 dark:text-zinc-400 pt-4 border-t border-zinc-200 dark:border-white/[0.06] group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
                       <span>{t.viewProject}</span>
                       <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </div>

@@ -23,12 +23,12 @@ export function Footer({ t }: { t: ReturnType<typeof getT> }) {
     <footer className="relative border-t border-zinc-200 dark:border-white/[0.06] py-16">
       <div className="max-w-[2000px] mx-auto px-6 md:px-16 xl:px-24 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
         <div className="flex items-center gap-4">
-          <Logo className="h-12 w-auto opacity-70 hover:opacity-100 transition-opacity" />
+          <Logo className="inline-flex shrink-0 items-center gap-2.5 dark:opacity-70 dark:hover:opacity-100 transition-opacity" />
           <div className="w-px h-5 bg-black/[0.10] dark:bg-white/[0.10]" />
-          <span className="text-[11px] text-zinc-600 dark:text-zinc-500 tracking-wide">© {t.footerRights}</span>
+          <span className="text-[11px] text-zinc-600 dark:text-zinc-400 tracking-wide">© {t.footerRights}</span>
           <span className="hidden sm:inline font-mono text-[10px] text-zinc-500 dark:text-zinc-600 tracking-wide" aria-hidden="true">{'/* est. 2020 · Tbilisi · view-source friendly */'}</span>
         </div>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-xs text-zinc-600 dark:text-zinc-500">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-xs text-zinc-600 dark:text-zinc-400">
           <a
             href="https://blueberryedu.ge"
             target="_blank"
